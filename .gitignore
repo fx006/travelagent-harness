@@ -1,0 +1,26 @@
+# IDE and OS files
+.idea/
+*.iml
+.DS_Store
+
+# Build output, dependencies and logs
+target/
+out/
+node_modules/
+dist/
+*.log
+logs/
+__pycache__/
+
+# Local settings and credentials
+/.local/
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.yaml
+application-local.properties
+*.pem
+*.key
+*.p12
+*.jks
